@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PetTrackingApp.NotesPage"
+             Title="Notlarım"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto, *" Padding="20" RowSpacing="15">
+
+        <Frame Grid.Row="0" BackgroundColor="White" CornerRadius="15" HasShadow="True" BorderColor="Transparent">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Yeni Not" FontAttributes="Bold" TextColor="Goldenrod" FontSize="16"/>
+                
+                <Entry x:Name="EntryTitle" Placeholder="Başlık" FontSize="14"/>
+                
+                <Editor x:Name="EditorDesc" Placeholder="Notunuzu buraya yazın..."  FontSize="14"/>
+
+                <Button Text="Kaydet"
+                        Clicked="AddNote_Clicked"
+                        BackgroundColor="Goldenrod"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="20"
+                        HeightRequest="40"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <CollectionView Grid.Row="1" x:Name="NotesList">
+            <CollectionView.EmptyView>
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                    <Label Text="Henüz hiç notun yok." TextColor="Gray"/>
+                </VerticalStackLayout>
+            </CollectionView.EmptyView>
+            
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    
+                    <Frame Margin="0,5" Padding="10" CornerRadius="10" BackgroundColor="Linen" BorderColor="Transparent">
+                        <Grid ColumnDefinitions="*, Auto" ColumnSpacing="10">
+                            
+                            <VerticalStackLayout Grid.Column="0" Spacing="2" VerticalOptions="Center">
+                                <Label Text="{Binding Title}" FontAttributes="Bold" TextColor="SaddleBrown" FontSize="16"/>
+                                <Label Text="{Binding Description}" TextColor="Black" FontSize="14" LineBreakMode="WordWrap"/>
+                            </VerticalStackLayout>
+
+                            <Button Grid.Column="1"
+                                    Text="Sil"
+                                    BackgroundColor="Red"
+                                    TextColor="White"
+                                    FontAttributes="Bold"
+                                    FontSize="12"
+                                    HeightRequest="40"
+                                    WidthRequest="60"
+                                    CornerRadius="10"
+                                    VerticalOptions="Center"
+                                    Clicked="SilBtn_Clicked"
+                                    CommandParameter="{Binding Id}"/>
+                            
+                        </Grid>
+                    </Frame>
+
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

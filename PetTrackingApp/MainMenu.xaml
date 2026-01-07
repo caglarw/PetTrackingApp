@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PetTrackingApp.MainMenu"
+             Title="Ana Menü"
+             BackgroundColor="White">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Frame BackgroundColor="Sienna" CornerRadius="15" Padding="20" BorderColor="Transparent">
+                <VerticalStackLayout>
+                    <Label x:Name="TextKarsilama" 
+                           Text="Merhaba Dostum! 🐾" 
+                           TextColor="White" 
+                           FontSize="24" 
+                           FontAttributes="Bold"/>
+                    
+                    <Label x:Name="LblOzet" 
+                           Text="Durum özeti yükleniyor..." 
+                           TextColor="WhiteSmoke" 
+                           FontSize="14"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="15">
+                <Frame Grid.Column="0" BackgroundColor="White" CornerRadius="10" BorderColor="Transparent">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Sonraki Aşı" TextColor="Gray" FontSize="12"/>
+                        <Label x:Name="LblGelecekAsi" Text="Aşı bilgisi yok" TextColor="Black" FontAttributes="Bold" FontSize="16"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="1" BackgroundColor="White" CornerRadius="10" BorderColor="Transparent">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Mama Durumu" TextColor="Gray" FontSize="12"/>
+                        <Label Text="%100" TextColor="Green" FontAttributes="Bold" FontSize="16"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <Label Text="Hızlı İşlemler" FontSize="18" FontAttributes="Bold" TextColor="#333" Margin="0,10,0,0"/>
+
+            <Grid RowDefinitions="100, 100" ColumnDefinitions="*,*" RowSpacing="15" ColumnSpacing="15">
+
+                <Button Grid.Row="0" Grid.Column="0"
+                        Text="Aşı Takvimi"
+                        BackgroundColor="Olive"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        Clicked="AsiButonu_Clicked"/>
+
+                <Button Grid.Row="0" Grid.Column="1"
+                        Text="Mama Takip"
+                        BackgroundColor="SaddleBrown"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        Clicked="MamaButonu_Clicked"/>
+
+                <Button Grid.Row="1" Grid.Column="0"
+                        Text="Sağlık ve Kilo"
+                        BackgroundColor="DarkGreen"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        Clicked="SaglikButonu_Clicked"/>
+
+                <Button Grid.Row="1" Grid.Column="1"
+                        Text="️Notlarım"
+                        BackgroundColor="Tan"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        Clicked="NotlarimButonu_Clicked"/>
+
+            </Grid>
+            <Button Text="Tüm Verileri Sil"
+                    Clicked="VerileriSilButonu_Clicked"
+                    BackgroundColor="Red" 
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    Margin="0,30,0,20"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

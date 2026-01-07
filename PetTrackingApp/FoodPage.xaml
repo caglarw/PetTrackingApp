@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PetTrackingApp.FoodPage"
+             Title="Mama Takip"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+
+            <Frame BackgroundColor="White" CornerRadius="20" HasShadow="True" BorderColor="Transparent">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Stok Durumu" FontSize="18" FontAttributes="Bold" TextColor="DarkRed" HorizontalOptions="Center"/>
+
+                    <ProgressBar x:Name="MamaProgressBar" Progress="1.0" ProgressColor="DarkOrange" ScaleY="5" Margin="0,10"/>
+
+                    <Grid ColumnDefinitions="*,*" Margin="0,10,0,0">
+                        <VerticalStackLayout Grid.Column="0">
+                            <Label Text="Kalan:" TextColor="Gray" FontSize="12"/>
+                            <Label x:Name="LblKalanMama" Text="---" FontAttributes="Bold" FontSize="20" TextColor="red"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" HorizontalOptions="End">
+                            <Label Text="Tahmini Bitiş:" TextColor="Gray" FontSize="12"/>
+                            <Label x:Name="LblMamaEndDate" Text="---" FontAttributes="Bold" FontSize="18" TextColor="Red"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                    
+                    <Label x:Name="LblBilgi" 
+                           Text="Kalan mama verilerini görmek için aşağıdan mama girişi yapın." 
+                           TextColor="Gray" 
+                           HorizontalOptions="Center" 
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Stok Güncelle" FontAttributes="Bold" TextColor="#546E7A" Margin="5,0"/>
+                
+                <Frame BackgroundColor="White" CornerRadius="15" BorderColor="Transparent">
+                    <VerticalStackLayout Spacing="15">
+                        
+                        <VerticalStackLayout>
+                            <Label Text="Paket Boyutu (Gram):" TextColor="Gray"/>
+                            <Entry x:Name="PaketInput" Placeholder="Miktarı girin." Keyboard="Numeric"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout>
+                            <Label Text="Günlük mama tüketimi (Gram):" TextColor="Gray"/>
+                            <Entry x:Name="GunlukInput" Placeholder="Miktarı girin." Keyboard="Numeric"/>
+                        </VerticalStackLayout>
+
+                        <Button Text="Yeni Paketi Kaydet"
+                                Clicked="YeniMamaBtn_Clicked"
+                                BackgroundColor="IndianRed"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="35"/>
+                        
+                    </VerticalStackLayout>
+                </Frame>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

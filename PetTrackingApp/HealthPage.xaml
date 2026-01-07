@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PetTrackingApp.HealthPage"
+             Title="Sağlık ve Kilo"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+
+            <Frame BackgroundColor="White" CornerRadius="20" BorderColor="Transparent">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Kilo Takibi" FontSize="20" FontAttributes="Bold" TextColor="DarkGreen" HorizontalOptions="Center"/>
+                    
+                    <Label Text="Bugünkü Kilosu (Kg):" TextColor="Gray"/>
+                    
+                    <Grid ColumnDefinitions="*, Auto" ColumnSpacing="10">
+                        <Frame Grid.Column="0" Padding="0" BorderColor="Gray" CornerRadius="10">
+                            <Entry x:Name="KiloInput" 
+                                   Placeholder="Kilo Girin" 
+                                   Keyboard="Numeric" 
+                                   TextColor="DarkGreen"
+                                   FontSize="18"
+                                   HorizontalTextAlignment="Center"/>
+                        </Frame>
+                        
+                        <Label Grid.Column="1" 
+                               Text="📅 Bugün" 
+                               VerticalOptions="Center" 
+                               TextColor="DarkGreen" 
+                               FontAttributes="Bold"/>
+                    </Grid>
+
+                    <Button Text="Kiloyu Kaydet"
+                            Clicked="AddWeight_Clicked"
+                            BackgroundColor="DarkGreen"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="25"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Kilo Geçmişi" FontAttributes="Bold" TextColor="#455A64" FontSize="18"/>
+
+                <CollectionView x:Name="KiloListesi" HeightRequest="300">
+                    <CollectionView.EmptyView>
+                        <Label Text="Henüz kilo kaydı yok." TextColor="Gray" HorizontalOptions="Center" Margin="0,20"/>
+                    </CollectionView.EmptyView>
+                    
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="0,5" Padding="15" CornerRadius="10" BackgroundColor="LightCyan" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="*, Auto">
+                                    
+                                    <VerticalStackLayout Grid.Column="0">
+                                        <Label Text="{Binding Date, StringFormat='{0:dd MMMM yyyy}'}" 
+                                               FontAttributes="Bold" TextColor="#00695C"/>
+                                        <Label Text="Ölçüm Yapıldı" FontSize="10" TextColor="Gray"/>
+                                    </VerticalStackLayout>
+
+                                    <Frame Grid.Column="1" BackgroundColor="White" Padding="10,5" CornerRadius="8">
+                                        <Label Text="{Binding Value, StringFormat='{0} Kg'}" 
+                                               TextColor="#004D40" 
+                                               FontAttributes="Bold"/>
+                                    </Frame>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

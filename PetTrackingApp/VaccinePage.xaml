@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PetTrackingApp.VaccinePage"
+             Title="Aşı Takvimi"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Yaklaşan Aşılar" 
+                       FontSize="20" 
+                       FontAttributes="Bold" 
+                       TextColor="Red"/>
+                
+                <CollectionView x:Name="YaklasanAsilarList">
+                    <CollectionView.EmptyView>
+                        <Label Text="Yaklaşan bir aşı bulunmuyor." TextColor="Gray"/>
+                    </CollectionView.EmptyView>
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="0,5" Padding="15" CornerRadius="15" BackgroundColor="LightGoldenrodYellow" BorderColor="DarkOrange">
+                                <Grid ColumnDefinitions="*, Auto">
+                                        <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="16" TextColor="red"  Grid.Column="0"/>
+                                        
+                                    <VerticalStackLayout Grid.Column="1">
+                                        <Label Text="Yapılması Gereken Tarih:" FontSize="10" TextColor="Gray"/>
+                                        <Label 
+                                            Text="{Binding NextDate, StringFormat='{0:dd.MM.yyyy}'}" 
+                                            FontAttributes="Bold" 
+                                            FontSize="16" 
+                                            TextColor="Red" 
+                                            VerticalOptions="Center"/>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Color="Black"/>
+
+            <Frame BackgroundColor="White" CornerRadius="20" BorderColor="Transparent">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Yeni Aşı Ekle" FontSize="18" FontAttributes="Bold" TextColor="#333" HorizontalOptions="Start"/>
+                    
+                    <Label Text="Hangi aşı yapıldı?" TextColor="Gray" FontSize="12"/>
+                    <Frame Padding="0" BorderColor="DarkGray" CornerRadius="10">
+                        <Picker x:Name="VaccinePicker" Title="Aşı Seçiniz" TextColor="Gray" TitleColor="Gray">
+                            <Picker.ItemsSource>
+                                <x:Array Type="{x:Type x:String}">
+                                    <x:String>Karma Aşı (1 Yıl)</x:String>
+                                    <x:String>Kuduz Aşısı (1 Yıl)</x:String>
+                                    <x:String>Lösemi Aşısı (1 Yıl)</x:String>
+                                    <x:String>İç Parazit (2 Ay)</x:String>
+                                    <x:String>Dış Parazit (3 Ay)</x:String>
+                                    <x:String>Mantar Aşısı (1 Yıl)</x:String>
+                                </x:Array>
+                            </Picker.ItemsSource>
+                        </Picker>
+                    </Frame>
+
+                    <Label Text="Ne zaman yapıldı?" TextColor="Gray" FontSize="12"/>
+                    <Frame Padding="0" BorderColor="DarkGray" CornerRadius="10">
+                        <DatePicker x:Name="VaccineDate" Format="dd MMMM yyyy" TextColor="Gray"/>
+                    </Frame>
+
+                    <Button Text="Takvimi Tamamla ve Ekle"
+                            Clicked="AsiEkleBtn_Clicked"
+                            BackgroundColor="IndianRed"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="25"
+                            Height="50"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <BoxView HeightRequest="1" Color="Black"/>
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Geçmiş Aşılarım" 
+                       FontSize="18" 
+                       FontAttributes="Bold" 
+                       TextColor="#546E7A"/>
+
+                <CollectionView x:Name="GecmisAsilarList" HeightRequest="200">
+                    <CollectionView.EmptyView>
+                        <Label Text="Aşı geçmişi boş." TextColor="Gray" HorizontalOptions="Center"/>
+                    </CollectionView.EmptyView>
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="0,5" Padding="10" CornerRadius="10" BackgroundColor="#ECEFF1" BorderColor="Transparent">
+                                <Grid ColumnDefinitions="*, Auto">
+                                    <Label Grid.Column="0" Text="{Binding Name}" TextColor="#455A64" VerticalOptions="Center"/>
+                                    <Label Grid.Column="1" 
+                                           Text="{Binding DateDone, StringFormat='Tarih: {0:dd.MM.yyyy}'}" 
+                                           FontSize="12" 
+                                           TextColor="Gray" 
+                                           VerticalOptions="Center"/>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

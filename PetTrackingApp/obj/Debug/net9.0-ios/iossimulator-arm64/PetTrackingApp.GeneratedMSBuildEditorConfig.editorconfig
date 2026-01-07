@@ -1,0 +1,79 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PetTrackingApp
+build_property.ProjectDir = /Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/FoodPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.FoodPage.xaml
+build_metadata.AdditionalFiles.TargetPath = FoodPage.xaml
+build_metadata.AdditionalFiles.RelativePath = FoodPage.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/HealthPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.HealthPage.xaml
+build_metadata.AdditionalFiles.TargetPath = HealthPage.xaml
+build_metadata.AdditionalFiles.RelativePath = HealthPage.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/MainMenu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.MainMenu.xaml
+build_metadata.AdditionalFiles.TargetPath = MainMenu.xaml
+build_metadata.AdditionalFiles.RelativePath = MainMenu.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/NotesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.NotesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = NotesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = NotesPage.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Colors.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Styles.xaml
+
+[/Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/VaccinePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = PetTrackingApp.VaccinePage.xaml
+build_metadata.AdditionalFiles.TargetPath = VaccinePage.xaml
+build_metadata.AdditionalFiles.RelativePath = VaccinePage.xaml

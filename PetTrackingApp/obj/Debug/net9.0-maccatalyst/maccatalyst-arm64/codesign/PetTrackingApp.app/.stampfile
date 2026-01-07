@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/caglarerdogan/RiderProjects/PetTrackingApp/PetTrackingApp/bin/Debug/net9.0-maccatalyst/maccatalyst-arm64/PetTrackingApp.app
